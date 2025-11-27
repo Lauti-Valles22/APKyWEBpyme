@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taquillo's Menu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>Taquillo's</h1>
+        <p class="subtitle">Tocá los productos para agregar a tu pedido</p>
+        <button id="open-cart" class="cart-btn">Ver pedido (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>MENÚ</h2>
+            <p>Elegí y armá tu pedido desde la tablet. Enviá tu orden directamente por WhatsApp.</p>
+        </section>
+
+        <section class="products" id="products"></section>
+    </main>
+
+    <aside id="cart-modal" class="cart-modal hidden">
+        <div class="cart-panel">
+            <button id="close-cart" class="close">✕</button>
+            <h3>Tu pedido</h3>
+            <ul id="cart-items" class="cart-items"></ul>
+
+            <div class="cart-footer">
+                <div class="total">
+                    <span>Total:</span> <strong id="cart-total">$0</strong>
+                </div>
+
+                <div class="cart-actions">
+                    <button id="clear-cart" class="btn secondary">Vaciar</button>
+                    <button id="send-whatsapp" class="btn primary">Enviar por WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <footer class="footer">
+        <p>Taquillo's Restaurant - Pedidos desde Tablet</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
